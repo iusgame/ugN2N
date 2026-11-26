@@ -1,6 +1,6 @@
 # ugN2N
 本项目已终止维护，后续更新已剥离n2n，使用自研N2T引擎
-详情请跳转到新仓库 → https://github.com/iusgame/ugN2T-Virtual-LAN-Gaming-Tool
+详情请跳转到新仓库 → https://github.com/iusgame/ugN2T
 
 新N2T引擎为独立协议，不支持市面其他协议互通
 本仓库仅作历史存档，习惯使用n2n联机的小伙伴可以自行研究。
