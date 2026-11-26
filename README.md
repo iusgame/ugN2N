@@ -1,4 +1,11 @@
 # ugN2N
+本项目已终止维护，后续更新已剥离n2n，使用自研N2T引擎
+详情请跳转到新仓库 → https://github.com/iusgame/ugN2T-Virtual-LAN-Gaming-Tool
+
+新N2T引擎为独立协议，不支持市面其他协议互通
+本仓库仅作历史存档，习惯使用n2n联机的小伙伴可以自行研究。
+
+
 一款基于 N2N 内核开发的游戏联机 GUI 客户端
 官网 → https://uglife.cn
 
